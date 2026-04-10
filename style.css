@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #d9d0c1; /* Bege claro da imagem */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #5d4037; /* Marrom escuro para o texto */
+    text-align: center;
+}
+
+.container {
+    max-width: 600px;
+    padding: 20px;
+}
+
+h1 { color: #d4a017; } /* Dourado/Amarelo */
+
+p { color: #d4a017; } /* Dourado/Amarelo */
+
+
+
+
+#timer {
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-top: 2px solid #d4a017;
+    padding-top: 10px;
+    margin-top: 10px;
+}
+
+#timer span {
+    color: #b8860b;
+}
+
+iframe {
+    margin-top: 20px;
+    border: none;
+    border-radius: 12px;
+}
+
+.petala {
+    position: fixed;
+    top: -10px;
+    width: 15px;
+    height: 15px;
+    background: pink;
+    border-radius: 50%;
+    opacity: 0.8;
+    animation: cair linear infinite;
+  }
+  @keyframes cair {
+    0% {
+      transform: translateY(0) translateX(0) rotate(0deg);
+    }
+    100% {
+      transform: translateY(100vh) translateX(100px) rotate(360deg);
+    }
+}  
